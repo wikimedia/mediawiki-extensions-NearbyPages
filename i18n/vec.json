@@ -1,9 +1,11 @@
 {
 	"@metadata": {
 		"authors": [
-			"Fierodelveneto"
+			"Fierodelveneto",
+			"Vajotwo"
 		]
 	},
+	"nearby": "Pàjine so posti cua vizin",
 	"nearby-pages-desc": "El xonta ła voxe speçałe [[Special:Nearby|Arente cuà]]",
 	"nearby-pages-distance": "{{PLURAL:$1|$1 km}}",
 	"nearby-pages-distance-meters": "{{PLURAL:$1|$1 m}}",
@@ -17,7 +19,7 @@
 	"nearby-pages-requirements-guidance": "Proa a doparar on navegadore web difarente o controła de no ver dexativà JavaScript.",
 	"nearby-pages-title": "Arente cuà",
 	"nearby-pages-info-heading": "Posti arente a ti",
-	"nearby-pages-info-description": "Te połi lèxar voxe intaresanti de {{SITENAME}} inte ła sesion Arente cuà",
-	"nearby-pages-info-show-random": "Mostra voxe a òcio",
-	"nearby-pages-info-show-button": "Mostra voxe arente cuà"
+	"nearby-pages-info-description": "Te połi łèxar voze interesanti de {{SITENAME}} so i posti cua vizin",
+	"nearby-pages-info-show-random": "Mostra pàjine a caxo",
+	"nearby-pages-info-show-button": "Mostra łe pàjine cua vizin"
 }
