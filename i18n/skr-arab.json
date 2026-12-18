@@ -1,13 +1,25 @@
 {
 	"@metadata": {
 		"authors": [
-			"Saraiki"
+			"Saraiki",
+			"Tauqeerkhansurani"
 		]
 	},
+	"nearby": "تہاݙے نیڑے دے موضوعات تے صفحے",
+	"nearby-pages-desc": "Nearby خصوصی صفحہ شامل کریندے",
 	"nearby-pages-distance": "{{PLURAL:$1|$1 کلومیٹر}}",
 	"nearby-pages-distance-meters": "{{PLURAL:$1|$1 میٹر}}",
+	"nearby-pages-error": "{{SITENAME}} نیڑے کوں کجھ مسائل پیش آندے پئے ہن۔egex تے مبنی اینٹی سپام اوزار جیہڑا ورقیاں وچ URL تے رجسٹرڈ ورتݨ آلیاں دے ای میل پتے روک فہرست وچ شامل کرݨ ݙیندے",
+	"nearby-pages-error-guidance": "سپام روک فہرست لاگ",
+	"nearby-pages-noresults": "ایہ واقعات سپام روک فہرست دے ٹکراواں دا ریکارڈ رکھدن۔",
+	"nearby-pages-noresults-guidance": "{{GENDER:$2|$1}} $4 شامل کرݨ دی کوشش کر تے $3 تے سپام روک فہرست دا ٹکراؤ پیدا کیتا۔",
+	"nearby-pages-permission-denied": "سپام روک فہرست لاگ ݙیکھو",
+	"nearby-pages-location-unavailable": "سپام روک فہرست لاگ ݙیکھݨا",
+	"nearby-pages-requirements": "سپام روک فہرست توں لنگھو",
+	"nearby-pages-requirements-guidance": "سپام روک فہرست توں لنگھݨا",
 	"nearby-pages-title": "نیڑے",
 	"nearby-pages-info-heading": "تہاݙے نال نال دیاں جاہیں",
+	"nearby-pages-info-description": "ترمیماں، تبصریاں وغیرہ کیتے ورتݨ آلیاں دا شکریہ ادا کرݨ دے لنک شامل کریندے۔",
 	"nearby-pages-info-show-random": "پوکھویں ورقے ݙکھاؤ",
 	"nearby-pages-info-show-button": "نیڑے آلے ورقے ݙکھاؤ"
 }
